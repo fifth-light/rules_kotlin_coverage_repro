@@ -16,6 +16,21 @@ kt_jvm_test(
 )
 
 kt_jvm_library(
+    name = "main_with_package_mismatch",
+    srcs = ["mismatch/MainWithPackage.kt"],
+)
+
+kt_jvm_test(
+    name = "test_with_package_mismatch",
+    srcs = ["mismatch/TestWithPackage.kt"],
+    test_class = "example.TestWithPackage",
+    deps = [
+        ":main_with_package_mismatch",
+        "@maven//:junit_junit",
+    ],
+)
+
+kt_jvm_library(
     name = "main_without_package",
     srcs = ["MainWithoutPackage.kt"],
 )

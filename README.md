@@ -22,6 +22,13 @@ May 25, 2026 12:41:57 PM com.google.devtools.coverageoutputgenerator.Main runWit
 WARNING: There was no coverage found.
 ```
 
+```
+INFO: From Testing //:test_with_package_mismatch:
+...
+May 25, 2026 1:00:14 PM com.google.devtools.coverageoutputgenerator.Main runWithArgs
+WARNING: There was no coverage found.
+```
+
 and in coverage report:
 
 ```
@@ -39,6 +46,12 @@ FNH:1
 DA:4,1
 LH:1
 LF:1
+end_of_record
+SF:mismatch/MainWithPackage.kt
+FNF:0
+FNH:0
+LH:0
+LF:0
 end_of_record
 
 ```
